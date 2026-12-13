@@ -1,0 +1,163 @@
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  padding: 0px;
+}
+
+/* navigation */
+nav {
+  background-color: white;
+  padding: 28px;
+  text-align: center;
+  border-bottom: 1px solid black;
+}
+
+nav a {
+  color: black;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  padding: 12px 22px;
+}
+
+nav a:hover {
+  color: #8b6b3d;
+  border-bottom: 1px solid #8b6b3d;
+}
+
+/* content */
+.container {
+  background-color: white;
+  padding: 70px;
+  border-bottom: 1px solid #dddddd;
+}
+
+/* title */
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  font-size: 40px;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  text-align: center;
+  color: black;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #8b6b3d;
+  border-bottom: 1px solid #dddddd;
+  padding-bottom: 12px;
+}
+
+p {
+  color: #333333;
+  text-align: center;
+}
+
+/* list */
+ul {
+  list-style-type: none;
+  text-align: center;
+}
+
+li {
+  color: #333333;
+  padding: 8px;
+}
+
+/* link*/
+a {
+  color: #8b6b3d;
+}
+
+a:hover {
+  color: black;
+}
+
+.center {
+  text-align: center;
+}
+
+/* profile picture */
+.profile-pic {
+  width: 280px;
+  height: 350px;
+  border: 1px solid #dddddd;
+  padding: 12px;
+}
+
+/* education */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #dddddd;
+  padding: 20px;
+  text-align: left;
+}
+
+th {
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: #8b6b3d;
+  border-bottom: 1px solid black;
+}
+
+/* gallery picture */
+.gallery {
+  text-align: center;
+}
+
+.gallery img {
+  width: 280px;
+  height: 320px;
+  border: 1px solid #dddddd;
+  padding: 12px;
+}
+
+.gallery img:hover {
+  border-color: black;
+}
+
+/* footer */
+footer {
+  background-color: black;
+  text-align: center;
+  padding: 35px;
+}
+
+/* footer sentence */
+footer p {
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+/* Video and audio */
+.media {
+  text-align: center;
+  padding: 15px;
+}
+
+video {
+  width: 20%;
+  border: 1px solid #dddddd;
+  padding: 12px;
+}
+
+audio {
+  width: 80%;
+}
